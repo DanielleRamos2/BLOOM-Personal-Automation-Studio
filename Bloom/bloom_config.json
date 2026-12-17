@@ -1,0 +1,26 @@
+{
+    "Faculdade": [
+        "https://unip.br/aluno/central/",
+        "https://teams.cloud.microsoft/",
+        "https://notebook.google.com/",
+        "https://chatgpt.com/",
+        "https://claude.ai/new"
+    ],
+    "Estudo pessoal": [
+        "https://chatgpt.com/",
+        "https://claude.ai/new",
+        "https://www.youtube.com/",
+        "https://docs.google.com/document/u/0/"
+    ],
+    "Começar o dia": [
+        "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox",
+        "https://www.linkedin.com/feed/foryou/",
+        "https://culto-equipe-flow.base44.app/",
+        "https://web.whatsapp.com/"
+    ],
+    "Desenvolvimento": [
+        "https://chatgpt.com/",
+        "https://claude.ai/new",
+        "http://localhost:5678/home/workflows"
+    ]
+}
